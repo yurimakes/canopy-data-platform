@@ -180,15 +180,6 @@ final_trip_gold_input
 - `weekly_outputs_gold`는 소비 계약이 확정되지 않은 draft 출력으로 아직 계산 연결되지 않았습니다.
 - 일부 외부 Delta 입력은 개발 검증 시 `PATH_NOT_FOUND`에 한해 typed 0-row DataFrame fallback을 사용하며, 권한·스키마 등 다른 통합 오류는 실패 처리합니다.
 
-## 작업 규칙
-
-- 팀 합의 없이 새로운 최상위 디렉터리를 만들지 않습니다.
-- 실제 애플리케이션 코드는 `apps/`에 두고, 개발·운영 보조 스크립트는 `tools/`에 둡니다.
-- 각 ML 예측 과제는 `ml/models/` 아래에 독립 디렉터리를 둡니다.
-- ML에서만 재사용하는 코드는 `ml/shared/`, 여러 시스템이 함께 사용하는 계약은 루트의 `shared/`에 둡니다.
-- Azure 전용 배포 및 인프라 정의는 `cloud/azure/`에 둡니다.
-- 명시적인 합의가 없는 한 대용량 데이터셋, 모델 바이너리, 캐시, 장기 비밀정보, 생성된 빌드 산출물은 커밋하지 않습니다.
-
 ## 기존 프로토타입
 
 이 저장소는 원래 `Hayden-Shin-Dev/canopy-data-platform`에서 포크되었습니다. 기존 구현 중 새 구조의 소유 위치가 명확하지 않은 항목은 부분적으로 옮겨 구조를 깨뜨리지 않도록 `legacy/original-data-platform/` 아래에 원형에 가깝게 보존합니다.
